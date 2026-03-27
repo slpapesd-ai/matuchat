@@ -1,0 +1,8 @@
+{
+  "name": "MatuChat! Realease Oficial",
+  "description": "Una plataforma social todo-en-uno que combina lo mejor de TikTok, Facebook, X y Reddit con una estética cromo única.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
